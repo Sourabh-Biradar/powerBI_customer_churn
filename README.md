@@ -1,4 +1,4 @@
-# Telecom Customer Churn Analysis Dashboard
+# Customer Churn Analysis Dashboard
 
 ## Project Overview
 
